@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-24T17:37:35.191Z",
+  "lastUpdated": "2026-12-02T02:15:02.449Z",
   "season": "2026/27",
   "source": "football-data.org",
   "fixtures": [
@@ -1219,7 +1219,10 @@
       "homeTeam": "Nottingham",
       "awayTeam": "Chelsea",
       "date": "2026-11-27T20:00:00Z",
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "competition": "Premier League"
     },
     {
@@ -1227,7 +1230,10 @@
       "homeTeam": "Leeds United",
       "awayTeam": "Coventry City",
       "date": "2026-11-28T15:00:00Z",
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 0
+      },
       "competition": "Premier League"
     },
     {
@@ -1235,7 +1241,10 @@
       "homeTeam": "Man United",
       "awayTeam": "Brentford",
       "date": "2026-11-28T15:00:00Z",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 4
+      },
       "competition": "Premier League"
     },
     {
@@ -1243,7 +1252,10 @@
       "homeTeam": "Ipswich Town",
       "awayTeam": "Aston Villa",
       "date": "2026-11-28T17:30:00Z",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "competition": "Premier League"
     },
     {
@@ -1251,7 +1263,10 @@
       "homeTeam": "Everton",
       "awayTeam": "Liverpool",
       "date": "2026-11-29T12:00:00Z",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "competition": "Premier League"
     },
     {
@@ -1259,7 +1274,10 @@
       "homeTeam": "Fulham",
       "awayTeam": "Bournemouth",
       "date": "2026-11-29T14:05:00Z",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 2
+      },
       "competition": "Premier League"
     },
     {
@@ -1267,7 +1285,10 @@
       "homeTeam": "Brighton Hove",
       "awayTeam": "Newcastle",
       "date": "2026-11-29T14:05:00Z",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "competition": "Premier League"
     },
     {
@@ -1275,7 +1296,10 @@
       "homeTeam": "Sunderland",
       "awayTeam": "Tottenham",
       "date": "2026-11-29T14:05:00Z",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 2
+      },
       "competition": "Premier League"
     },
     {
@@ -1283,7 +1307,10 @@
       "homeTeam": "Crystal Palace",
       "awayTeam": "Hull City",
       "date": "2026-11-29T14:05:00Z",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 3
+      },
       "competition": "Premier League"
     },
     {
@@ -1291,7 +1318,10 @@
       "homeTeam": "Arsenal",
       "awayTeam": "Man City",
       "date": "2026-11-29T16:30:00Z",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "competition": "Premier League"
     },
     {
@@ -1299,7 +1329,10 @@
       "homeTeam": "Coventry City",
       "awayTeam": "Ipswich Town",
       "date": "2026-12-01T20:00:00Z",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 0
+      },
       "competition": "Premier League"
     },
     {
